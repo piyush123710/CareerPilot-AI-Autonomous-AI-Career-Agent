@@ -1,0 +1,6 @@
+{
+  "name": "CareerPilot AI",
+  "description": "Autonomous AI Career Agent assisting job seekers with multi-agent job search, resume optimization, mock interviews, and career pathing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
